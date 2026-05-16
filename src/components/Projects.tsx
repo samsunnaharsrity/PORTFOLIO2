@@ -5,37 +5,38 @@ import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import FadeIn from './animations/FadeIn';
 import Magnetic from './animations/Magnetic';
+import { FaPlay } from 'react-icons/fa';
 
 const projects = [
   {
     id: 1,
-    title: 'Checkout UI',
+    title: ' SunCart – Summer Essentials Store',
     category: 'Web Application',
-    description: 'A clean, focused checkout UI for an e-commerce platform. Designed to reduce friction and maximize conversions through clear layout, validation, and trust-building elements.',
-    image: 'https://lh3.googleusercontent.com/aida/ADBb0uj2wOvkQhi6ksIDun4xEm8t999tXZHC9ej4jivELeYmYpBMX0qMYC8_Er6ucTCD6GWvScj8QZ5I5jtcr1KgWzeqiHWV3YqI7TevKMLmwFhxKiqo8ubfN1S7nqbtEVuALy_bF8jOq4d9RlJoumy8wQgEIR7jNhd5sXM0-gwY-257-3Mjy16iVfEgDbUaZ0-wCBYOjY7dcDMf7HWbspxn-GKux_xsWyzIdgyau7NZ-QjpqzR1Q8lqGwWNQBzabC9wslqfBT1C00oY',
-    objectPosition: '10% 55%',
-    repo: '#',
-    demo: '#'
+    description: 'SunCart is a responsive e-commerce platform designed for seamless online shopping experiences. The application includes product categories, interactive UI components, dynamic product management, and modern responsive design principles.',
+    image: '/sun.png',
+    objectPosition: '10% 5%',
+    repo: 'https://github.com/samsunnaharsrity/category-a8-suncart',
+    demo: ' https://category-a8-suncart.vercel.app'
   },
   {
     id: 2,
-    title: 'Clinic Dashboard',
+    title: 'KeenKeeper',
     category: 'Web Application',
-    description: 'Clinic management dashboard built for clarity and efficiency. Prioritizes quick access to patient data, appointment stats, and admin tools via clear layout and visual hierarchy.',
-    image: 'https://lh3.googleusercontent.com/aida/ADBb0uj2wOvkQhi6ksIDun4xEm8t999tXZHC9ej4jivELeYmYpBMX0qMYC8_Er6ucTCD6GWvScj8QZ5I5jtcr1KgWzeqiHWV3YqI7TevKMLmwFhxKiqo8ubfN1S7nqbtEVuALy_bF8jOq4d9RlJoumy8wQgEIR7jNhd5sXM0-gwY-257-3Mjy16iVfEgDbUaZ0-wCBYOjY7dcDMf7HWbspxn-GKux_xsWyzIdgyau7NZ-QjpqzR1Q8lqGwWNQBzabC9wslqfBT1C00oY',
-    objectPosition: '48% 55%',
-    repo: '#',
-    demo: '#'
+    description: 'A responsive full-stack assignment management web application with authentication, dynamic data rendering, and interactive user features built for smooth performance and clean user experience.',
+    image: '/kinekeeper.png',
+    objectPosition: '8% 5%',
+    repo: 'https://github.com/samsunnaharsrity/Assignment-7',
+    demo: 'https://assignment-7-nine-bice.vercel.app'
   },
   {
     id: 3,
-    title: 'Corporate Website',
+    title: 'Job Application Tracker',
     category: 'Web Application',
-    description: 'Corporate website for an Algerian agri-food distributor, focused on trust-building through clear structure, strong visuals, and intuitive navigation.',
-    image: 'https://lh3.googleusercontent.com/aida/ADBb0uj2wOvkQhi6ksIDun4xEm8t999tXZHC9ej4jivELeYmYpBMX0qMYC8_Er6ucTCD6GWvScj8QZ5I5jtcr1KgWzeqiHWV3YqI7TevKMLmwFhxKiqo8ubfN1S7nqbtEVuALy_bF8jOq4d9RlJoumy8wQgEIR7jNhd5sXM0-gwY-257-3Mjy16iVfEgDbUaZ0-wCBYOjY7dcDMf7HWbspxn-GKux_xsWyzIdgyau7NZ-QjpqzR1Q8lqGwWNQBzabC9wslqfBT1C00oY',
-    objectPosition: '80% 55%',
-    repo: '#',
-    demo: '#'
+    description: 'A modern responsive web project developed using HTML, CSS, and JavaScript. The application focuses on clean design, smooth user interaction, and mobile-friendly layouts while demonstrating frontend development fundamentals.',
+    image: '/job.png',
+    objectPosition: '80% 5%',
+    repo: 'https://github.com/samsunnaharsrity/assignment-4',
+    demo: ' https://samsunnaharsrity.github.io/assignment-4/'
   }
 ];
 
@@ -78,7 +79,14 @@ function ProjectCard({ project }: { project: typeof projects[0] }) {
           style={{ objectPosition: project.objectPosition }}
         />
         <div className="absolute inset-0 bg-brand-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
-          <span className="text-white font-bold text-lg bg-brand-primary/80 px-6 py-2 rounded-full shadow-lg">View Details</span>
+        <a
+          href={project.repo}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-white font-bold text-lg bg-brand-primary/80 px-6 py-2 rounded-full shadow-lg"
+        >
+          View Details
+        </a>
         </div>
       </div>
       <h4 className="text-xl font-bold text-gray-800 mb-2">{project.title}</h4>
@@ -93,21 +101,21 @@ function ProjectCard({ project }: { project: typeof projects[0] }) {
               alt="GitHub" 
               width={16} 
               height={16} 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdZN1ZTXTpxm0qSQU4BAd7xyV0kWSJKS28qxXn-kDvdgn_i0UFXRNMRjJRJ1tZBYzFGZ4IizF7SdoK-sGLtgSbpcfK4LBVD2MajlB33ik3rd7CoeHqwwLTe56_2HQVHJP5Og4cXZdMblrp5_yVPV8T2FsWKLoARMQCQ9SaaMm6BbHyI31mNHxsVBQjqdOBMb_vy1t0fzbu5wREZtaf91-k9lTrz2YEOvhQjNZgNUCDIsJeBTdP9oPZY__kxjyM1vOzy9uTKOOAaw" 
+              src="/github.png" 
               className="opacity-70"
             />
           </a>
         </Magnetic>
         <Magnetic>
-          <button className="btn-gradient px-5 py-2 rounded-xl text-sm font-bold flex items-center gap-2">
-            Demo 
-            <Image 
-              alt="Play" 
-              width={14} 
-              height={14} 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3eZso8Jh2T7Qjjoac0k4yk2l8mvvw3KCwyf0j0JjKNdVNO2auTFj83zFiXi04FqQ-8xvg9Yy1es138O5OKSjpXG0Rf8fkd4TtjrmGkuZv8o5bHccaWsQXQOUA0HJ5yKDq_5cDBy36mdSBOspJu-dAxBks1aDws6dCIVxv8cuxMT8lBmZt2MN2B0Gcj8wSuRdN_pwpNSqyreCWl3P3jZ1NrGySt540N9QUYK7iESFZW8_wW2_FXVnAMZO51vxEsDAYaAgbPOs4ew" 
-            />
-          </button>
+          <a
+            href={project.demo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-gradient px-5 py-2 rounded-xl text-sm font-bold flex items-center gap-2 "
+          >
+            Demo
+            <FaPlay size={12} />
+          </a>
         </Magnetic>
       </div>
     </motion.div>
@@ -126,7 +134,7 @@ export default function Projects() {
       {/* Filter Tabs */}
       <FadeIn delay={0.2}>
         <div className="flex justify-center mb-12">
-          <div className="bg-white/80 p-1.5 rounded-2xl border border-brand-primary/10 flex relative shadow-sm backdrop-blur-sm">
+          <div className="bg-white/80 rounded-2xl border border-brand-primary/10 flex relative shadow-sm backdrop-blur-sm">
             <motion.div
               layoutId="activeTab"
               className="absolute bg-brand-primary rounded-xl h-[calc(100%-12px)] my-1.5"
@@ -135,7 +143,7 @@ export default function Projects() {
             />
             <button 
               onClick={() => setActiveCategory('Web Application')}
-              className={`px-8 py-2.5 rounded-xl text-sm font-bold transition-colors relative z-10 ${activeCategory === 'Web Application' ? 'text-white' : 'text-gray-500 hover:text-gray-800'}`}
+              className={`px-8 py-2.5 text-center rounded-xl text-sm font-bold transition-colors relative z-10 ${activeCategory === 'Web Application' ? 'text-white' : 'text-gray-500 hover:text-gray-800'}`}
             >
               Web Application
             </button>

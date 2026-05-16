@@ -62,7 +62,8 @@ export default function Navbar() {
         animate={{ opacity: 1, x: 0 }}
         className="text-2xl font-bold text-gray-800"
       >
-        Samsun<span className="text-brand-primary">&lt;/&gt;</span>
+        Samsun
+        {/* <span className="text-brand-primary"></span> */}
       </motion.div>
       <ul className="hidden md:flex space-x-8 text-sm font-semibold text-gray-500">
         {navLinks.map((link) => (

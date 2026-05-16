@@ -19,7 +19,8 @@ export default function Footer() {
       <FadeIn viewportMargin="0px">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-2xl font-bold text-gray-800">
-            Samsun<span className="text-brand-primary">&lt;/&gt;</span>
+            Samsun
+            {/* <span className="text-brand-primary">&lt;/&gt;</span> */}
           </div>
           <ul className="flex space-x-6 text-sm font-bold text-gray-500">
             {navLinks.map((link) => (

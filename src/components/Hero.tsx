@@ -46,7 +46,7 @@ export default function Hero() {
       <div ref={glow2Ref} className="ambient-glow top-1/2 -right-40 opacity-30" />
       
       {/* Animated Grid Lines */}
-      <div className="absolute inset-0 pointer-events-none opacity-40">
+      <div className="absolute inset-0 pointer-events-none opacity-40 ">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#8F87F110_1px,transparent_1px),linear-gradient(to_bottom,#8F87F110_1px,transparent_1px)] bg-[size:60px_60px]" />
       </div>
 
@@ -75,28 +75,59 @@ export default function Hero() {
           </motion.p>
           <div className="flex flex-wrap items-center gap-6">
             <Magnetic>
-              <button className="btn-gradient px-8 py-3 rounded-2xl font-bold flex items-center gap-2 shadow-[0_10px_20px_rgba(143,135,241,0.2)] hover:shadow-[0_15px_30px_rgba(143,135,241,0.3)]">
+              <a
+                href="https://mail-attachment.googleusercontent.com/attachment/u/1/?ui=2&ik=641842883b&attid=0.1&permmsgid=msg-f:1865359260773373044&th=19e3165d54e1d474&view=att&disp=safe&realattid=19e316540622a811af41&zw&saddbat=ANGjdJ8wND8Z8YFXWvZiy99FJ54Ms9bZQo3m8gg8xAcpGoIkGiP7U94JS24Wbv82AQlVYd8g_jBcTFzOjsOB3Y6rHbURCnfFImgymRhL-W0H0TogLA2g2jxQK9Sp7hjyFgmpFutqAebazoJK0-1aVvpe5AuRagbh4RttHSeZ8lSk1Dt3TJQvBfr1SE5HSsBD_neJ8hQMpHsEgCqfsWTBPjvL-ff29tYWRMayDHbWqYMPcbRj9k8Hd9XLt1ABxt0qsMkLtIZr8xGtUeTZe8VwbQBb5BjvfZPyprweDSSPKsgmyRnVmf-zil7630ihdQSLGQCo1Y0gYVlwGlHvsCqNkSzWQvzxIhqZLBNXm-nUaaoKIWA0C-Zgn1y8zovbYXhAJhIB6UXt_g7ecyOgcNfObyRvaP5ksicj5DACsD61XgsvecWNGtg1m5lhzEM9pWxRF2i0NDVuqFMZj9FCea4-l5wBOHumQU2e-LDPca6eG-vIInv4UV80E0BkTi8MDwZJDUqW7-1f8ImbS0dNilA9RS2boHZFsh_I1mLoRRC1ivHvvRmTv3rIUJ8sXoQx6fczzn6_NF60anMLcAj-2a8OITAK6oE26KnGQHAqVXcGlx66Soka8p589-AwsPts2jtWrS_Xg6BqCaZrsbmYIQq4DsLpeOOrimzdTWU5G7D0AVoqu5yFUqb3N8PnP0Kp1fyhPoZPzuhiUyvZkCVbKqoBCcbnpjBhMrLtEJCuZwdhRoiW-rpM3ZnlVBSrCpGvQ8BuehgGhzdBW0WV7dlS2zgZxuwFLGvJfPklZvT0UTym5RWFfRgDtiSWWF_ZcxMmaMDQYvZ90nMF0dHEaY3ZRvH2rZmX2-FbSFdbADaSk5jWXPWc7VrW-0ZLitIQQeeJNabCnxkHBbf8POCUBGcA8EGt1bQSg5jQ4lRiizn8kTNPIJloJ5jlFbF_mwUOQUsXI-7Xae8zbrL94nuPpTDITtwvosAI8pEARigBXRToqXFM-xdYbMzvHLXhnfJkezraignuB7r8nYOoqwR-03y0rGlfklD9r1pPwVma0kLzvNOXhIAYR4R_K_pl5kwbru4_bhY"
+                download
+                className="btn-gradient px-8 py-3 rounded-2xl font-bold flex items-center gap-2 shadow-[0_10px_20px_rgba(143,135,241,0.2)] hover:shadow-[0_15px_30px_rgba(143,135,241,0.3)]"
+              >
                 Download Resume
-                <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
+
+                <svg
+                  className="h-5 w-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                  />
                 </svg>
-              </button>
+              </a>
             </Magnetic>
-            <div className="flex items-center gap-4">
-              {[
-                { alt: 'GitHub', src: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDLcruFhZBUWuBRmQfK6d9-0YSvTkNgGDmSwmLby0IZvBrDydreC5ZhIqeTshFasGbdv7V0c_hwBKrcdjAOU6VH0bB3YWvkjZkFCjFiKR7-iByTLniGbHqh-HSWlnlzyKv99qgsuNkoiZfRf6DZKvsS7WBKbkk7v2LsWUocs-Ekk3xLkyr2WsWK-urX8wRbqAYVhQBlnPYdyLgM6GcwhUjOQ5HEsvd1lNGyz_UUK_fJ5rChN47V7FQ7RD5-IbJ2xjw395HXv8pGlQ' ,
-                  link: "https://github.com/samsunnaharsrity"
-                },
-                { alt: 'LinkedIn', src: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCf_tWOiCFTxrOemP16wx72G8ZgJ_Q47Iz2ouliucVHSXDvaf_z9LH07XwLs1JPZtSfWXmBREMCwNZcwAjmpWGijKpNmVyhnSkhi8XSXN_asWrYmg3dL1VnBThE1Zqb8rjKjNoC8PA6vR9vFAqXjbDiTby1rkEoE0sHfr3CQdWo5QrusF9ZqHrOZw7qtEsxIe_yhZsXrGtKajxyOUK_UVZDNDwZPrPDRrwLEdniTwdvJKcWGYj6uskMhipJWJFS18G5-DecRlphkw' },
-                // { alt: 'Medium', src: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDk4WGt8EbONDPKy4ngLOsoZeNnLr3OjLiJMY7iYY0imAe-bN69ZbuzhPiRGWPHb5cEkFC7BCzODBvw26IB5SWRJe-KF5bm_sAlArEzvpyKGT0N787tyId4mVlrRiniOYuww8hmZXtyaDSv5p0s9n1VwDqimlI72JFqBqLCR35ALcO8pmVpJvA533oK0qxVZ77W9ONztUj8AcfGiiuzvOjXXZcVe8LK3a6gtBlGAqE402n7qY3rj8g18tPv0-JOgscRb9ZSXNJhcQ' },
-              ].map((social, idx) => (
-                <Magnetic key={idx}>
-                  <a className="text-gray-400 hover:text-brand-primary transition-all duration-300" href="#">
-                    <Image alt={social.alt} width={24} height={24} src={social.src} className="hover:scale-125 transition-transform" />
-                  </a>
-                </Magnetic>
-              ))}
-            </div>
+              <div className="flex items-center gap-4">
+                {[
+                  {
+                    alt: "GitHub",
+                    src: "/github.png",
+                    link: "https://github.com/samsunnaharsrity",
+                  },
+                  {
+                    alt: "LinkedIn",
+                    src: "/linkedin.png",
+                    link: "https://linkedin.com/in/samsunnahar",
+                  },
+                ].map((social, idx) => (
+                  <Magnetic key={idx}>
+                    <a
+                      href={social.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-400 hover:text-brand-primary transition-all duration-300"
+                    >
+                      <Image
+                        alt={social.alt}
+                        width={24}
+                        height={24}
+                        src={social.src}
+                        className="hover:scale-125 transition-transform"
+                      />
+                    </a>
+                  </Magnetic>
+                ))}
+              </div>
           </div>
         </div>
         {/* Hero Image */}
@@ -113,21 +144,24 @@ export default function Hero() {
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
               className="absolute -top-4 left-0 bg-white/80 p-2 rounded-2xl shadow-lg border border-brand-primary/10 z-10 backdrop-blur-sm"
             >
-              <Image alt="Node" width={32} height={32} src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlgyYwEXtGGbLET1nrrZbOBTrAiLGtY_X7r-EC8bpUns3Z1hkWB8caxQsLZVh9xOnoF4D-sXb-Pxf_XGU7Uy3P63V3QftzKYf7HlRpVxpMTsLSd1wvJua6Sh1UYF64fgi3mTTzAXyEbDT1Ca2oyobO-Rfcoo7E9E1tm29CbHaE3cjKOb3IlBdU_GTeSOWMXthhS4iAwT3fQdsHDSnfM81p38aLiNMSPcCrzaat_3CCRNiRNXa8DhIFB27lGpjy6qVspELVoPwvwA" />
+              <Image alt="Node" width={32} height={32} 
+              src="/node.png" />
             </motion.div>
             <motion.div 
               animate={{ y: [0, 15, 0] }}
               transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
               className="absolute top-10 -right-4 bg-white/80 p-2 rounded-2xl shadow-lg border border-brand-primary/10 z-10 backdrop-blur-sm"
             >
-              <Image alt="HTML5" width={32} height={32} src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXKWAPz1YGKLiCdagamLnlKu5kqQomIiZMLp6JRwVBRT4Z4pX_Go0V-lFDJDacDrBqPntmE5ILUUG9glKW674LPsjCUz6DL_Zh5inAbLOln5KxrLXmrzXI4LuSgjZac114kw4Pdj4WA3d43Uwvc-ohrOIHOjHicAlxO9lE3KoNHoPxQ-K846kNVJWxnnMoXESvm0OTu2iOXIlJyVajr5K78GTqwObglOBk1N6WFAI0-nW2wJmiuH57Fvp1kCnaIzF1pMNvHyzhKQ" />
+              <Image alt="HTML5" width={32} height={32} 
+              src="/html.png" />
             </motion.div>
             <motion.div 
               animate={{ x: [0, 15, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
               className="absolute -bottom-4 right-10 bg-white/80 p-2 rounded-2xl shadow-lg border border-brand-primary/10 z-10 backdrop-blur-sm"
             >
-              <Image alt="React" width={32} height={32} src="https://lh3.googleusercontent.com/aida-public/AB6AXuACITLITKGL2yMRztHTFNEiqFNr5QSjPbrYeDiiCqfOD20SK64U6jUrvRk73I3wkMU7zq_Wl_Oez4cVyVQmzhmOEheZ85r_zbuv2IQQLCv-k39srlelxSk-iJv5yJ2eh0LyRqrmORNJ9QaRCt8U1YRLT_SAWx37PWC4sqiztvWNWqKaR7Z-Kq2oIvs1lIagjrXatVayc_WozZJQTANOfSCimmOdqzPw7IfjADy4L0Xc05vPwT78q6Fga2KeUL0t_SykZi7V9KSBiw" />
+              <Image alt="React" width={32} height={32} 
+              src="/react.png" />
             </motion.div>
             
             <div className="w-full h-full rounded-full overflow-hidden border-[8px] border-brand-accent/20 profile-glow relative">
@@ -140,10 +174,10 @@ export default function Hero() {
               {/* main img */}
               <Image 
                 alt="Samsun Working" 
-                width={400} 
-                height={400} 
+                width={200} 
+                height={200} 
                 className="w-full h-full object-cover transition duration-700 scale-110 hover:scale-100" 
-                src="https://lh3.googleusercontent.com/aida/ADBb0uj2wOvkQhi6ksIDun4xEm8t999tXZHC9ej4jivELeYmYpBMX0qMYC8_Er6ucTCD6GWvScj8QZ5I5jtcr1KgWzeqiHWV3YqI7TevKMLmwFhxKiqo8ubfN1S7nqbtEVuALy_bF8jOq4d9RlJoumy8wQgEIR7jNhd5sXM0-gwY-257-3Mjy16iVfEgDbUaZ0-wCBYOjY7dcDMf7HWbspxn-GKux_xsWyzIdgyau7NZ-QjpqzR1Q8lqGwWNQBzabC9wslqfBT1C00oY" 
+                src="/p1.png" 
                 style={{ objectPosition: '50% 10%' }}
               />
             </div>

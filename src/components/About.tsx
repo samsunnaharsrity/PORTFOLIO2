@@ -52,8 +52,8 @@ export default function About() {
                 width={450} 
                 height={450} 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida/ADBb0uj2wOvkQhi6ksIDun4xEm8t999tXZHC9ej4jivELeYmYpBMX0qMYC8_Er6ucTCD6GWvScj8QZ5I5jtcr1KgWzeqiHWV3YqI7TevKMLmwFhxKiqo8ubfN1S7nqbtEVuALy_bF8jOq4d9RlJoumy8wQgEIR7jNhd5sXM0-gwY-257-3Mjy16iVfEgDbUaZ0-wCBYOjY7dcDMf7HWbspxn-GKux_xsWyzIdgyau7NZ-QjpqzR1Q8lqGwWNQBzabC9wslqfBT1C00oY" 
-                style={{ objectPosition: '25% 65%' }}
+                src="/p2.jpg" 
+                style={{ objectPosition: '25% 45%' }}
               />
             </motion.div>
           </div>
